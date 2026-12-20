@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" font-family="Satoshi, Helvetica, Arial, sans-serif">
+  <!-- Order status machine of the Gulshan Cafe API (ALLOWED_STATUS_TRANSITIONS). Statuses only move forward. -->
+  <rect width="600" height="800" rx="28" fill="#141210"/>
+  <text x="44" y="70" font-size="18" letter-spacing="3" fill="#f7f6f1" fill-opacity=".45" font-family="JetBrains Mono, Consolas, monospace">ORDER STATUS</text>
+  <text x="44" y="112" font-size="30" font-weight="700" fill="#f7f6f1">Forward only</text>
+  <line x1="88" y1="186" x2="88" y2="606" stroke="#f7f6f1" stroke-opacity=".18" stroke-width="3"/>
+  <g font-size="24" font-weight="700" fill="#f7f6f1">
+    <g transform="translate(0 186)"><circle cx="88" cy="0" r="14" fill="#a9b9a5"/><text x="128" y="9">PLACED</text></g>
+    <g transform="translate(0 291)"><circle cx="88" cy="0" r="14" fill="#a9b9a5"/><text x="128" y="9">PREPARING</text></g>
+    <g transform="translate(0 396)"><circle cx="88" cy="0" r="14" fill="#a9b9a5"/><text x="128" y="9">READY</text></g>
+    <g transform="translate(0 501)"><circle cx="88" cy="0" r="14" fill="#a9b9a5"/><text x="128" y="9">SERVED</text></g>
+    <g transform="translate(0 606)"><circle cx="88" cy="0" r="14" fill="#e8dcc8"/><text x="128" y="9">COMPLETED</text></g>
+  </g>
+  <g font-size="17" fill="#f7f6f1" fill-opacity=".45">
+    <text x="128" y="222">from POS, floor or QR</text>
+    <text x="128" y="327">kitchen has it</text>
+    <text x="128" y="432">ready at the pass</text>
+    <text x="128" y="537">at the table</text>
+    <text x="128" y="642">can still be cancelled</text>
+  </g>
+  <rect x="44" y="694" width="512" height="66" rx="16" fill="#c78f76" fill-opacity=".18"/>
+  <circle cx="80" cy="727" r="9" fill="#c78f76"/>
+  <text x="104" y="735" font-size="20" font-weight="700" fill="#f7f6f1">CANCELLED <tspan font-weight="400" fill-opacity=".6">· from any status, final</tspan></text>
+</svg>

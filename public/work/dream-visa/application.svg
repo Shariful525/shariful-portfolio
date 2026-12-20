@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <!-- Illustration of the Dream Visa super-admin application screen. Sample data only. -->
+  <defs>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#5f7a5a"/><stop offset="1" stop-color="#a9b9a5"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#111" flood-opacity=".08"/></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="#f4f3ee"/>
+
+  <!-- Sidebar -->
+  <rect width="272" height="1000" fill="#121412"/>
+  <g transform="translate(32 40)">
+    <rect width="34" height="34" rx="9" fill="#a9b9a5"/>
+    <path d="M9 22 L17 10 L25 22 Z" fill="#121412"/>
+    <text x="48" y="15" fill="#f7f6f1" font-size="15" font-weight="700">Dream Visa</text>
+    <text x="48" y="32" fill="#f7f6f1" fill-opacity=".45" font-size="11">Super admin</text>
+  </g>
+  <g font-size="14" fill="#f7f6f1">
+    <text x="32" y="136" fill-opacity=".35" font-size="10.5" letter-spacing="1.6">OPERATIONS</text>
+    <g fill-opacity=".62">
+      <text x="60" y="178">Dashboard</text>
+    </g>
+    <rect x="20" y="196" width="232" height="40" rx="10" fill="#a9b9a5" fill-opacity=".16"/>
+    <rect x="20" y="206" width="3" height="20" rx="1.5" fill="#a9b9a5"/>
+    <text x="60" y="221" font-weight="700">Applications</text>
+    <g fill-opacity=".62">
+      <text x="60" y="264">Applicants</text>
+      <text x="60" y="304">B2B partners</text>
+      <text x="60" y="344">Commissions</text>
+    </g>
+    <text x="32" y="396" fill-opacity=".35" font-size="10.5" letter-spacing="1.6">CATALOG</text>
+    <g fill-opacity=".62">
+      <text x="60" y="438">Services</text>
+      <text x="60" y="478">Countries</text>
+      <text x="60" y="518">Universities</text>
+      <text x="60" y="558">Forms</text>
+      <text x="60" y="598">Document types</text>
+    </g>
+    <text x="32" y="650" fill-opacity=".35" font-size="10.5" letter-spacing="1.6">FINANCE &amp; ACCESS</text>
+    <g fill-opacity=".62">
+      <text x="60" y="692">Invoices</text>
+      <text x="60" y="732">Payments</text>
+      <text x="60" y="772">Roles</text>
+      <text x="60" y="812">Audit logs</text>
+    </g>
+  </g>
+  <g fill="#f7f6f1" fill-opacity=".5">
+    <circle cx="40" cy="173" r="6"/><circle cx="40" cy="259" r="6"/><circle cx="40" cy="299" r="6"/><circle cx="40" cy="339" r="6"/>
+    <circle cx="40" cy="433" r="6"/><circle cx="40" cy="473" r="6"/><circle cx="40" cy="513" r="6"/><circle cx="40" cy="553" r="6"/><circle cx="40" cy="593" r="6"/>
+    <circle cx="40" cy="687" r="6"/><circle cx="40" cy="727" r="6"/><circle cx="40" cy="767" r="6"/><circle cx="40" cy="807" r="6"/>
+  </g>
+  <circle cx="40" cy="216" r="6" fill="#a9b9a5"/>
+
+  <!-- Top bar -->
+  <rect x="272" width="1328" height="72" fill="#ffffff"/>
+  <rect x="272" y="72" width="1328" height="1" fill="#111" fill-opacity=".07"/>
+  <text x="312" y="43" font-size="13" fill="#111" fill-opacity=".45">Applications  /  <tspan fill="#111" fill-opacity="1" font-weight="700">APP-2026-0142</tspan></text>
+  <rect x="1060" y="20" width="330" height="34" rx="17" fill="#f4f3ee"/>
+  <circle cx="1082" cy="37" r="6" fill="none" stroke="#111" stroke-opacity=".35" stroke-width="2"/>
+  <text x="1098" y="42" font-size="12.5" fill="#111" fill-opacity=".38">Search applications, applicants…</text>
+  <circle cx="1430" cy="37" r="16" fill="#f4f3ee"/><circle cx="1430" cy="37" r="5" fill="#c78f76"/>
+  <circle cx="1480" cy="37" r="18" fill="#e8dcc8"/>
+  <text x="1474" y="42" font-size="12" font-weight="700" fill="#111">SA</text>
+
+  <!-- Application header -->
+  <g transform="translate(312 104)">
+    <rect width="1248" height="132" rx="18" fill="#fff" filter="url(#sh)"/>
+    <text x="32" y="48" font-size="12" letter-spacing="1.4" fill="#111" fill-opacity=".45">STUDY PERMIT · CANADA</text>
+    <text x="32" y="88" font-size="30" font-weight="700" fill="#111" letter-spacing="-.6">Undergraduate application</text>
+    <text x="32" y="114" font-size="13.5" fill="#111" fill-opacity=".55">Sample applicant  ·  submitted via a B2B partner agency</text>
+    <rect x="760" y="34" width="118" height="30" rx="15" fill="#a9b9a5" fill-opacity=".3"/>
+    <circle cx="778" cy="49" r="4.5" fill="#3f5a3b"/>
+    <text x="790" y="54" font-size="12.5" font-weight="700" fill="#3f5a3b">In review</text>
+    <g font-size="12" fill="#111">
+      <text x="760" y="96" fill-opacity=".45">Workflow</text><text x="760" y="116" font-weight="700">UG · Canada  v3</text>
+      <text x="930" y="96" fill-opacity=".45">Progress</text><text x="930" y="116" font-weight="700">2 of 6 steps</text>
+      <text x="1080" y="96" fill-opacity=".45">Invoice</text><text x="1080" y="116" font-weight="700">Partially paid</text>
+    </g>
+  </g>
+
+  <!-- Timeline -->
+  <g transform="translate(312 264)">
+    <rect width="780" height="700" rx="18" fill="#fff" filter="url(#sh)"/>
+    <text x="32" y="50" font-size="18" font-weight="700" fill="#111">Application timeline</text>
+    <rect x="510" y="30" width="238" height="28" rx="14" fill="#f4f3ee"/>
+    <text x="526" y="49" font-size="11.5" fill="#111" fill-opacity=".6">Snapshot · taken at submission</text>
+    <rect x="32" y="80" width="716" height="8" rx="4" fill="#f4f3ee"/>
+    <rect x="32" y="80" width="250" height="8" rx="4" fill="url(#bar)"/>
+
+    <line x1="58" y1="140" x2="58" y2="650" stroke="#111" stroke-opacity=".1" stroke-width="2"/>
+    <line x1="58" y1="140" x2="58" y2="330" stroke="#5f7a5a" stroke-width="2"/>
+
+    <!-- step 1 completed -->
+    <g transform="translate(0 116)">
+      <circle cx="58" cy="24" r="14" fill="#5f7a5a"/><path d="M51 24 l5 5 l9 -10" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      <text x="92" y="22" font-size="15.5" font-weight="700" fill="#111">Profile &amp; documents</text>
+      <text x="92" y="44" font-size="12.5" fill="#111" fill-opacity=".5">Completed · 12 Feb</text>
+      <rect x="640" y="8" width="108" height="26" rx="13" fill="#a9b9a5" fill-opacity=".25"/><text x="658" y="26" font-size="11.5" fill="#3f5a3b" font-weight="700">Completed</text>
+    </g>
+    <!-- step 2 completed -->
+    <g transform="translate(0 206)">
+      <circle cx="58" cy="24" r="14" fill="#5f7a5a"/><path d="M51 24 l5 5 l9 -10" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      <text x="92" y="22" font-size="15.5" font-weight="700" fill="#111">Offer letter</text>
+      <text x="92" y="44" font-size="12.5" fill="#111" fill-opacity=".5">Completed · 28 Feb</text>
+      <rect x="640" y="8" width="108" height="26" rx="13" fill="#a9b9a5" fill-opacity=".25"/><text x="658" y="26" font-size="11.5" fill="#3f5a3b" font-weight="700">Completed</text>
+    </g>
+    <!-- step 3 in progress -->
+    <g transform="translate(0 296)">
+      <rect x="20" y="-14" width="744" height="140" rx="14" fill="#f4f3ee"/>
+      <circle cx="58" cy="24" r="14" fill="#fff" stroke="#c78f76" stroke-width="3"/><circle cx="58" cy="24" r="5" fill="#c78f76"/>
+      <text x="92" y="22" font-size="15.5" font-weight="700" fill="#111">Tuition deposit</text>
+      <text x="92" y="44" font-size="12.5" fill="#111" fill-opacity=".5">Expected by 20 Mar</text>
+      <rect x="626" y="8" width="122" height="26" rx="13" fill="#c78f76" fill-opacity=".22"/><text x="642" y="26" font-size="11.5" fill="#8a4f37" font-weight="700">In progress</text>
+      <rect x="92" y="62" width="320" height="50" rx="10" fill="#fff"/>
+      <text x="106" y="82" font-size="10.5" letter-spacing="1.2" fill="#111" fill-opacity=".45">NOTE TO APPLICANT</text>
+      <text x="106" y="100" font-size="12.5" fill="#111">Deposit receipt requested</text>
+      <rect x="424" y="62" width="324" height="50" rx="10" fill="#fff" stroke="#111" stroke-opacity=".08" stroke-dasharray="4 4"/>
+      <text x="438" y="82" font-size="10.5" letter-spacing="1.2" fill="#111" fill-opacity=".45">INTERNAL NOTE</text>
+      <text x="438" y="100" font-size="12.5" fill="#111">Follow up with partner on Friday</text>
+    </g>
+    <!-- pending steps -->
+    <g transform="translate(0 456)" fill="#111">
+      <circle cx="58" cy="24" r="12" fill="#fff" stroke="#111" stroke-opacity=".18" stroke-width="2"/>
+      <text x="92" y="22" font-size="15.5" font-weight="700" fill-opacity=".75">Visa file submission</text>
+      <text x="92" y="44" font-size="12.5" fill-opacity=".45">Pending</text>
+    </g>
+    <g transform="translate(0 526)" fill="#111">
+      <circle cx="58" cy="24" r="12" fill="#fff" stroke="#111" stroke-opacity=".18" stroke-width="2"/>
+      <text x="92" y="22" font-size="15.5" font-weight="700" fill-opacity=".75">Biometrics</text>
+      <text x="92" y="44" font-size="12.5" fill-opacity=".45">Pending · internal only</text>
+      <rect x="640" y="8" width="108" height="26" rx="13" fill="#111" fill-opacity=".06"/><text x="660" y="26" font-size="11.5" fill-opacity=".55">Hidden</text>
+    </g>
+    <g transform="translate(0 596)" fill="#111">
+      <circle cx="58" cy="24" r="12" fill="#fff" stroke="#111" stroke-opacity=".18" stroke-width="2"/>
+      <text x="92" y="22" font-size="15.5" font-weight="700" fill-opacity=".75">Decision</text>
+      <text x="92" y="44" font-size="12.5" fill-opacity=".45">Pending</text>
+    </g>
+  </g>
+
+  <!-- Documents -->
+  <g transform="translate(1116 264)">
+    <rect width="444" height="380" rx="18" fill="#fff" filter="url(#sh)"/>
+    <text x="28" y="50" font-size="18" font-weight="700" fill="#111">Required documents</text>
+    <text x="28" y="74" font-size="12.5" fill="#111" fill-opacity=".5">From the service's requirements</text>
+    <g font-size="14" fill="#111">
+      <g transform="translate(28 104)"><rect width="388" height="48" rx="11" fill="#f4f3ee"/><circle cx="24" cy="24" r="9" fill="#5f7a5a"/><path d="M19.5 24 l3 3 l6 -6" stroke="#fff" stroke-width="2.2" fill="none"/><text x="46" y="29">Passport</text><text x="300" y="29" font-size="12" fill="#3f5a3b" font-weight="700">Verified</text></g>
+      <g transform="translate(28 162)"><rect width="388" height="48" rx="11" fill="#f4f3ee"/><circle cx="24" cy="24" r="9" fill="#5f7a5a"/><path d="M19.5 24 l3 3 l6 -6" stroke="#fff" stroke-width="2.2" fill="none"/><text x="46" y="29">Academic transcripts</text><text x="300" y="29" font-size="12" fill="#3f5a3b" font-weight="700">Verified</text></g>
+      <g transform="translate(28 220)"><rect width="388" height="48" rx="11" fill="#f4f3ee"/><circle cx="24" cy="24" r="9" fill="#5f7a5a"/><path d="M19.5 24 l3 3 l6 -6" stroke="#fff" stroke-width="2.2" fill="none"/><text x="46" y="29">English test result</text><text x="300" y="29" font-size="12" fill="#3f5a3b" font-weight="700">Verified</text></g>
+      <g transform="translate(28 278)"><rect width="388" height="48" rx="11" fill="#fff" stroke="#c78f76" stroke-width="1.5"/><circle cx="24" cy="24" r="9" fill="none" stroke="#c78f76" stroke-width="2"/><text x="46" y="29">Bank statement</text><text x="290" y="29" font-size="12" fill="#8a4f37" font-weight="700">Requested</text></g>
+    </g>
+  </g>
+
+  <!-- Invoice -->
+  <g transform="translate(1116 668)">
+    <rect width="444" height="296" rx="18" fill="#121412"/>
+    <text x="28" y="50" font-size="12" letter-spacing="1.4" fill="#f7f6f1" fill-opacity=".5">INVOICE · INV-0089</text>
+    <text x="28" y="98" font-size="36" font-weight="700" fill="#f7f6f1" letter-spacing="-1">60% paid</text>
+    <rect x="28" y="124" width="388" height="10" rx="5" fill="#f7f6f1" fill-opacity=".12"/>
+    <rect x="28" y="124" width="233" height="10" rx="5" fill="#a9b9a5"/>
+    <g font-size="13" fill="#f7f6f1">
+      <text x="28" y="182" fill-opacity=".55">Service fee</text><text x="330" y="182">Paid</text>
+      <text x="28" y="214" fill-opacity=".55">Processing</text><text x="330" y="214">Paid</text>
+      <text x="28" y="246" fill-opacity=".55">Visa filing</text><text x="330" y="246" fill="#c78f76">Due</text>
+    </g>
+  </g>
+</svg>
