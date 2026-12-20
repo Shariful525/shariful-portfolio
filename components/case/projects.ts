@@ -77,7 +77,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "gulshan-cafe-rms",
-    name: "Gulshan Cafe RMS",
+    name: "Gulshan Cafe",
     short: "Gulshan Cafe",
     kind: "Restaurant management system",
     role: "Backend Developer",

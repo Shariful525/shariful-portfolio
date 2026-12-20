@@ -36,7 +36,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             <h3
               id={titleId}
               data-split="lines"
-              className="mt-8 font-black uppercase leading-[0.9] tracking-[-0.045em] [font-size:clamp(1.65rem,8.4vw,2.3rem)] sm:[font-size:clamp(2.3rem,4.3vw,5.2rem)] lg:mt-auto"
+              className="my-8 font-black uppercase leading-[0.9] tracking-[-0.045em] [font-size:clamp(1.65rem,8.4vw,2.3rem)] sm:[font-size:clamp(2.3rem,4.3vw,5.2rem)] lg:mt-auto"
             >
               {project.name}
             </h3>
@@ -104,7 +104,7 @@ export function SelectedWork() {
             <h2 id="work-title" data-split="lines" className="t-display mt-6">
               Built for
               <br />
-              real use<span className="text-clay">.</span>
+              real use<span className="text-lime-300">.</span>
             </h2>
           </div>
           <p data-reveal className="t-body col-span-12 max-w-[40ch] text-paper/60 lg:col-span-4">

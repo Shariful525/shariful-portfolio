@@ -60,7 +60,7 @@ export function Hero() {
             </span>
             <span className="mask-line pl-[0.55em] lg:pl-[0.3em]" data-hero-line="b">
               <span className="text-white">
-                what&rsquo;s next<span className="text-clay">.</span>
+                what&rsquo;s next<span className="text-lime-300">.</span>
               </span>
             </span>
           </h1>

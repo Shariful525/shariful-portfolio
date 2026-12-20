@@ -33,7 +33,7 @@ export function Contact() {
         >
           <span className="block text-stone">Have an idea?</span>
           <span className="block md:pl-[calc((100%+var(--gap))/12*1)]">
-            Let&rsquo;s make it real<span className="text-clay">.</span>
+            Let&rsquo;s make it real<span className="text-lime-300">.</span>
           </span>
         </h2>
 

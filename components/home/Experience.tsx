@@ -40,7 +40,7 @@ export function Experience() {
               <br />
               front to the
               <br />
-              back end<span className="text-clay">.</span>
+              back end<span className="text-black">.</span>
             </h2>
           </div>
           <p data-reveal className="t-body col-span-12 max-w-[40ch] text-ink/70 lg:col-span-3 lg:col-start-10">
